@@ -24,8 +24,6 @@ Conversor disponível na [web](https://cmoeda.vercel.app) e em APK para Android.
 
 Gestão e divulgação de fazendas, produtos e actividades agrícolas.
 
-![AgroLink](./imagens/projetos/agrolink.jpg)
-
 ### BM Segurança
 
 Plataforma para uma empresa de segurança.
