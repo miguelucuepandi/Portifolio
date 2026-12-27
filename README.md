@@ -1,5 +1,9 @@
 # Portefólio de Miguel Ucuepandi
 
+**Ver online:** [miguelucuepandi.vercel.app](https://miguelucuepandi.vercel.app)
+
+<img src="./imagens/perfil/person1.jpg" alt="Miguel Ucuepandi" width="200">
+
 Site pessoal onde apresento os meus projectos, as tecnologias que uso e os meus contactos.
 
 ## Funcionalidades
@@ -10,9 +14,21 @@ Site pessoal onde apresento os meus projectos, as tecnologias que uso e os meus 
 
 ## Projectos apresentados
 
-- **Conversor de Moeda:** conversor disponível na [web](https://cmoeda.vercel.app) e em APK para Android
-- **AgroLink:** gestão e divulgação de fazendas, produtos e actividades agrícolas
-- **BM Segurança:** plataforma para uma empresa de segurança
+### Conversor de Moeda
+
+Conversor disponível na [web](https://cmoeda.vercel.app) e em APK para Android.
+
+![Conversor de Moeda](./imagens/projetos/conversor.png)
+
+### AgroLink
+
+Gestão e divulgação de fazendas, produtos e actividades agrícolas.
+
+![AgroLink](./imagens/projetos/agrolink.jpg)
+
+### BM Segurança
+
+Plataforma para uma empresa de segurança.
 
 ## Feito com
 
@@ -21,10 +37,6 @@ HTML, CSS e JavaScript. Os ícones vêm do [Devicon](https://devicon.dev) e o ti
 ## Como ver localmente
 
 Abre o ficheiro `index.html` no navegador ou usa a extensão Live Server do VS Code. É preciso ligação à internet para carregar os ícones e o tipo de letra.
-
-## Imagens
-
-`./imagens/perfil/person1.jpg`, `./imagens/projetos/agrolink.jpg`, `./imagens/projetos/conversor.png`, `./imagens/projetos/agrolink.jpg`
 
 ## Contacto
 
