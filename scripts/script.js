@@ -1,71 +1,27 @@
 
-const header = document.querySelector('header')
-const btn = document.getElementById('btnMenu')
-const lista = document.querySelector('header ul#lista')
-let sections = document.querySelectorAll('section');
-let navLinks = document.querySelectorAll('body a[href^="#"]')
-const menuItens = document.querySelectorAll('body header a[href^="#"], section#top a')
-let btnSubir = document.querySelector("a#btnSubir")
+const D = 'https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/';
+const I = { js: ['JavaScript', 'javascript'], node: ['Node.js', 'nodejs'], express: ['Express', 'express'], react: ['React Native', 'react'], java: ['Java', 'java'], php: ['PHP', 'php'], laravel: ['Laravel', 'laravel'], mysql: ['MySQL', 'mysql'], supabase: ['Supabase', 'supabase'], html: ['HTML5', 'html5'], css: ['CSS3', 'css3'] };
+const icone = k => `<li><img src="${D}${I[k][1]}/${I[k][1]}-original.svg" alt="${I[k][0]}" title="${I[k][0]}"></li>`;
+const web = ['html', 'css', 'js', 'php', 'mysql'];
 
-btn.addEventListener('click', function() {
-    btn.classList.toggle('ativar')
-    lista.classList.toggle('mostrar')
-})
+// nome, descrição, tecnologias, link, captura de ecrã (opcional)
+const P = [
+    ['Conversor de Moeda', 'Conversor de moedas disponível na web e em APK para Android.', ['react', 'js'], 'https://cmoeda.vercel.app', './imagens/projetos/conversor.png'],
+    ['AgroLink', 'Gestão e divulgação de fazendas, produtos e actividades agrícolas.', web, 'https://agrolink.rf.gd', './imagens/projetos/agrolink.jpg'],
+    ['BM Segurança', 'Plataforma para uma empresa de segurança e vigilância.', web, 'https://bmseguranca.vercel.app/', './imagens/projetos/bmseguranca.png'],
+];
+const mostrar = f => lista.innerHTML = P.filter(p => !f || p[2].includes(f)).map(([n, d, t, u, ft]) => `<article class="proj"><div class="foto"><span>Foto: ${ft}</span><img src="${ft}" alt="Ecrã do ${n}" onerror="this.remove()"></div><div class="texto"><h3>${n}</h3><p>${d}</p><ul class="icones">${t.map(icone).join('')}</ul>${u != '#' ? `<p><a href="${u}">Visitar projecto</a></p>` : ''}</div></article>`).join('');
+mostrar();
 
-window.addEventListener('scroll', function() {
-    header.classList.toggle('rolou', window.scrollY > 50)
-})
+// Filtro: só mostra tecnologias usadas em algum projecto
+let ativo = '';
 
-window.addEventListener('scroll', function() {
-    btnSubir.classList.toggle('aparece', window.scrollY > 200)
-})
-
-window.onscroll = () => {
-    sections.forEach(sec => {
-        let top = window.scrollY;
-        let offset = sec.offsetTop - 200;
-        let height = sec.offsetHeight;
-        let id = sec.getAttribute('id');
-
-        if (top >= offset && top < offset + height) {
-            navLinks.forEach(links => {
-                links.classList.remove('ativo');
-                document.querySelector('header nav a[href*=' + id + ']').classList.add('ativo');
-            });
-            addReview(id);
-        } else {
-           removeReview(id);
-        }
-    })
-}
-
-menuItens.forEach(item => {
-    item.addEventListener('click', rolagemPorClick);
-})
-
-function rolagemPorClick(event) {
-    event.preventDefault();
-    const element = event.target;
-    const id = element.getAttribute('href')
-    const to = document.querySelector(id).offsetTop;
-
-    window.scroll({
-        top: to - 95,
-        behavior: 'smooth'
-    });
-}
-function addReview(id) {
-    section = document.querySelector("section#"+id)
-    section.classList.add("revela")
-}
-function removeReview(id) {
-    section = document.querySelector("section#"+id)
-    section.classList.remove("revela")
-}
-
-btnSubir.addEventListener("click", function(event) {
-    //event.preventDefault()
-    window.scroll({
-        top: 0,
-    });
-})
+Object.keys(I).filter(k => P.some(p => p[2].includes(k))).forEach(k => {
+    const b = document.createElement('button');
+    b.innerHTML = `<img src="${D}${I[k][1]}/${I[k][1]}-original.svg" alt="${I[k][0]}">`;
+    b.title = 'Ver projectos com ' + I[k][0];
+    b.setAttribute('aria-pressed', 'false');
+    b.onclick = () => { ativo = ativo === k ? '' : k;[...filtros.children].forEach(x => x.setAttribute('aria-pressed', x === b && !!ativo)); mostrar(ativo) };
+    filtros.append(b);
+});
+stack.innerHTML = Object.keys(I).map(icone).join('');

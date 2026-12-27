@@ -1,220 +1,86 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="./estilos/bootstrap-icons.css">
-    <link rel="stylesheet" href="./estilos/index.css">
-    <link rel="stylesheet" href="./estilos/animacao.css">
-    <link rel="shortcut icon" href="./imagens/perfil/icon.ico">
-    <title> Miguel Ucuepandi</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="shortcut icon" href="./imagens/perfil/icon.ico" type="image/x-icon">
+    <title>Miguel Ucuepandi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./estilos/style.css">
 </head>
+
 <body>
+    <div class="w">
+        <nav><strong>Miguel Ucuepandi</strong>
+            <div><a href="#projectos">Projectos</a><a href="#sobre">Sobre</a><a href="#contacto">Contacto</a></div>
+        </nav>
 
-<a target="_blank" href="https://wa.me/+244932083458?text=Olá, Miguel!" id="btnSubir"><i class="bi bi-whatsapp"></i></a>
-    
-<header>
-    <nav>
-        <div id="logo"><a href="#top">M.U</a></div>
-        
-        <ul id="lista">
-            <li><a href="#top" class="ativo">Inicio</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#projectos">Projectos</a></li>
-            <li><a href="#contactos">Contactos</a></li>
-        </ul>
-        
-        <button id="btnMenu">
-            <span class="linha"></span>
-            <span class="linha esconder"></span>
-            <span class="linha"></span>
-        </button>
-    </nav>
-</header>
+        <header>
+            <div>
+                <h1>Tem uma ideia? Posso ajudar a pô-la a funcionar.</h1>
+                <p class="lead">Sou o Miguel, desenvolvedor full-stack com foco no back-end e membro fundador da Nzala
+                    Studio.</p>
+                <a class="btn" href="#contacto">Falar comigo</a><a href="#projectos">Ver o meu trabalho</a>
+            </div>
+            <img src="./imagens/perfil/person1.jpg" alt="Miguel Ucuepandi">
+        </header>
 
-<main>
-    <section id="top" class="revela">
-        <div class="texto">
-            <strong>Olá, eu sou o</strong>
-            <h1>Miguel Ucuepandi</h1>
-            <h2>Desenvolvedor Web(Full-stack) </h2>
-            <p>Eu sou um jovem apaixonado por tecnologia,  e meu foco é transformar ideias em soluções digitais inovadoras</p>
-            <a href="#sobre" >Ver Sobre </a>
-        </div>
-    </section> <!-- fim da section top -->
-    <h1>Um pouco mais sobre mim</h1>
-    <section id="sobre" >
-        <div class="foto">
-            <img src="imagens/perfil/person1.jpg" alt="">
-        </div>
-        <div class="texto">
-            <h1>Miguel Ucuepandi</h1>
-            <h2>Programador Web</h2>
-            <p>
-                <p>
-					Olá! Meu nome é <strong>Miguel</strong>, tenho 20 anos de idade e sempre fui apaixonado por tecnologia. Desde cedo me interessei por entender como as coisas funcionam por trás das telas, o que me levou naturalmente ao mundo da programação.
-                    <br />
-                    <br />
-                    Sou uma pessoa que gosta de aprender todos os dias, enfrentar desafios e buscar novas experiências que me ajudem a evoluir como profissional e como pessoa. Acredito que a tecnologia muda vidas — e quero fazer parte dessa transformação.
-                    <br />
-                    <br />
-                    Trabalho com desenvolvimento web, focado especificamente no Back-end, e estou sempre em busca de melhorar minhas habilidades, explorar novas ideias e construir soluções eficientes e bem organizadas.
-                    <br />
-                    <br />
-                    Estou disponível e aberto a qualquer oportunidade de trabalho, colaboração ou projeto que permita colocar meus conhecimentos em prática e ao mesmo tempo aprender algo novo.
-                    <br />
-                    Se quiser conversar ou conhecer melhor meu trabalho, será um prazer!
-                    <br />
-				</p>
-				<br />
-				<p>
-				    <a target="_blank" href="https://wa.me/+244932083458"><i class="bi bi-whatsapp"></i></a>
-					<a target="_blank" href="https://www.facebook.com/miguelucuepandi"><i class="bi bi-facebook"></i></a>
-					<a target="_blank" href="https://github.com/miguelucuepandi"><i class="bi bi-github"></i></a>
-					<a target="_blank" href="https://www.linkedin.com/in/miguel-ucuepandi-45987737a"><i class="bi bi-linkedin"></i></a>
-				</p>
-            </p>
-        </div>
-    </section> <!-- fim da section sobre -->
-    <h1>Projectos em que trabalhei</h1>
-    <section id="projectos">
-        <div class="container">
-            <div class="projecto">
-                <div class="foto">
-                    <a href="https://agroganho.rf.gd" target="_blank"><img src="./imagens/projetos/agroganho.jpg" alt="foto"></a>
-                </div>
-                <div class="texto">
-                    <h2>AgroGanho</h2>
-                    <div class="descricao">
-                    	AgroGanho é uma plataforma web nacional que tem como principal objectivo a divulgação de produtos agrícolas.
-                    </div>
-                    <ul>
-                    	<li>HTML5</li>
-                    	<li>CSS3</li>
-                    	<li>JavaScript</li>
-                    	<li>PHP</li>
-                    	<li>MySQL</li>
-                    </ul>
-                    <a class="btn" href="https://agroganho.rf.gd" target="_blank">Visitar Projecto</a>
-                </div>
+        <section id="projectos">
+            <div class="topo">
+                <h2>Projectos</h2>
+                <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tecnologia"></div>
             </div>
-            <div class="projecto">
-                <div class="foto">
-                    <a href="https://bmseguranca.vercel.app" target="_blank"><img src="./imagens/projetos/bmseguranca.png" alt="foto"></a>
-                </div>
-                <div class="texto">
-                    <h2>BM Segurança</h2>
-                    <div class="descricao">
-                    	Esta é uma plataforma para a BM segurança. Uma empresa de segurança.
-                    </div>
-                    <ul>
-                    	<li>HTML5</li>
-                    	<li>CSS3</li>
-                    	<li>JavaScript</li>
-                    	<li>PHP</li>
-                    	<li>MySQL</li>
-                    </ul>
-                    <a class="btn" href="#" target="_blank">Visitar Projecto</a>
-                </div>
-            </div>
-            <div class="projecto">
-                <div class="foto">
-                    <a href="https://lubtravel.rf.gd" target="_blank" ><img src="imagens/projetos/lubtravel.jpg" alt="foto"></a>
-                </div>
-                <div class="texto">
-                    <h2>LubTravel</h2>
-                    <div class="descricao">
-                    	Com a LubTravel você conhecerá os pontos e destinos turísticos do nosso pais a um click de distância 
-                    </div>
-                    <ul>
-                    	<li>HTML5</li>
-                    	<li>CSS3</li>
-                    	<li>JavaScript</li>
-                    	<li>PHP</li>
-                    	<li>MySQL</li>
-                    </ul>
-                    <a class="btn" href="https://lubtravel.rf.gd" target="_blank">Visitar Projecto</a>
-                </div>
-            </div>
-            <div class="projecto">
-                <div class="foto">
-                    <a href="https://agrolink.rf.gd" target="_blank"><img src="./imagens/projetos/agrolink.jpg" alt="foto"></a>
-                </div>
-                <div class="texto">
-                    <h2>AgroLink</h2>
-                    <div class="descricao">
-                        AgroLink é uma plataforma que ajuda na gestão e divulgação de fazendas, produtos e actividades agrícolas
-                    </div>
-                    <ul>
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                        <li>JavaScript</li>
-                        <li>PHP</li>
-                        <li>MySQL</li>
-                    </ul>
-                    <a class="btn" href="https://agrolink.rf.gd" target="_blank">Visitar Projecto</a>
-                </div>
-            </div>
-        </div>
-    </section>  <!-- Fim da projectos -->
-    
-    <section id="contactos">
-        <div class="texto">
-            <h1>Vamos conversar</h1>
-            <p>Entre em contacto comigo caso queira trocar ideias ou desenvolver um sistema, estarei a espera de sua mensagem</p>
-            <div class="contacto">
-                <a href="tel:+244 932 083 458"><i class="bi bi-telephone-fill"></i> +244 932 083 458</a>
-                <a href="tel:+244 950 596 662"><i class="bi bi-telephone-fill"></i> +244 950 596 662</a>
-                <a href="mailto:miguel.ucuepandi@gmail.com"><i class="bi bi-envelope-fill"></i> miguel.ucuepandi@gmail.com</a>
-            </div>
-        </div>
-        <form method="POST" onsubmit="enviarWhatsApp(event)">
-            <input type="text" name="nome" id="nome" placeholder="Seu nome" required>
-            <textarea name="mensagem" id="mensagem" cols="30" rows="10" placeholder="Digite sua mensagem aqui..."></textarea>
-            <button type="submit" name="btnEnviarM" id="btnEnviarM">Enviar via WhatsApp</button>
-        </form>
-    </section>  <!-- Fim da section contactos -->
-</main> 
+            <div id="lista"></div>
+        </section>
 
-<footer>
-    <section id="info">
-        <h2>Miguel Ucuepandi </h2>
-        <p></p>
-        <div class="social">
-					<a target="_blank" href="https://www.facebook.com/miguelucuepandi"><i class="bi bi-facebook"></i></a>
-					<a target="_blank" href="https://github.com/miguelucuepandi"><i class="bi bi-github"></i></a>
-					<a target="_blank" href="https://www.linkedin.com/in/miguel-ucuepandi-45987737a"><i class="bi bi-linkedin"></i></a>
-					<a target="_blank" href="https://wa.me/+244932083458"><i class="bi bi-whatsapp"></i></a>
-        </div>
-    </section>
-    
-    <section id="linksR">
-        <h2>Links Uteiss</h2>
-        <ul>
-            <li><a href="#top"><i class="bi bi-arrow-right-circle-fill"></i> Inicio</a></li>
-            <li><a href="#sobre"><i class="bi bi-arrow-right-circle-fill"></i> Sobre</a></li>
-            <li><a href="#projectos"><i class="bi bi-arrow-right-circle-fill"></i> Projectos</a></li>
-            <li><a href="#contacto"><i class="bi bi-arrow-right-circle-fill"></i> Contacto</a></li>
-        </ul>
-    </section>
-    
-    <section id="infoContacto">
-        <h2>Informações de contacto</h2>
-        <div class="contacto">
-           <a href="tel:+244 932083458"><i class="bi bi-telephone-fill"></i> +244 932 083 458</a>
-           <a href="tel:+244 950 596 662"><i class="bi bi-telephone-fill"></i> +244 950 596 662</a>
-           <a href="mailto:miguelucuepandi@gmail.com"><i class="bi bi-envelope-fill"></i> miguel.ucuepandi@gmail.com</a> 
-        </div>
-    </section>
-    
-    <section id="baixo">
-        <br />
-        <p><a href="#" target="_self" >MIGUEL UCUEPANDI 2025 &copy; Todos os direitos reservados.</a></p>
-    </section>
-</footer>
-    
-    <!-- Javascript-->
-    <script src="scripts/script.js"></script>
-    <script src="scripts/mensagem.js"></script>
+        <section>
+            <h2>Tecnologias</h2>
+            <ul class="icones stack" id="stack"></ul>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre mim</h2>
+            <div class="sobre">
+                <p>Tenho 20 anos e estudo Ciências da Computação no Instituto Politécnico da Huíla. Sempre quis entender
+                    o que acontece por trás das telas, e foi isso que me levou à programação.</p>
+                <p>Procuro construir soluções eficientes e bem organizadas, pensadas para quem as vai usar.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Como posso ajudar</h2>
+            <dl>
+                <div>
+                    <dt>Sites e plataformas web</dt>
+                    <dd>Do site de uma empresa a um sistema com base de dados.</dd>
+                </div>
+                <div>
+                    <dt>Aplicações móveis</dt>
+                    <dd>Aplicações para Android com React Native e Expo.</dd>
+                </div>
+                <div>
+                    <dt>Back-end e APIs</dt>
+                    <dd>Lógica do servidor, autenticação e dados.</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div>
+                <h3>Tem um projecto ou uma ideia? Vamos conversar.</h3>
+                <p class="lead">Estou aberto a trabalho e colaborações.</p>
+                <a class="btn" href="https://wa.me/244932083458">Escrever no WhatsApp</a><a
+                    href="mailto:miguel.ucuepandi@gmail.com">miguel.ucuepandi@gmail.com</a>
+                <p style="margin-top:24px">+244 932 083 458<br>+244 950 596 662</p>
+                <p><a href="https://github.com/miguelucuepandi">GitHub</a> &nbsp; <a href="#">LinkedIn</a></p>
+            </div>
+        </section>
+
+        <footer>© 2027 Miguel Ucuepandi</footer>
+    </div>
+
+    <script src="./scripts/script.js"></script>
 </body>
-</html61
+</html>
